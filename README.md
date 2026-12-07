@@ -16,4 +16,4 @@ Marketing: https://timeflewapp.github.io/
 Support: https://timeflewapp.github.io/support.html
 Privacy (Apple and Google): https://timeflewapp.github.io/privacy.html
 
-No deployment or GitHub registration has been performed. No dependencies or build step. Preview: `python3 -m http.server 8080`. iOS App Store: https://apps.apple.com/app/timeflew/id6836302736 (live 4 Dec 2026). Add the Google Play link when Android is public. Revisit privacy copy if features or hosting change.
+No deployment or GitHub registration has been performed. No dependencies or build step. Preview: `python3 -m http.server 8080`. iOS App Store: https://apps.apple.com/app/timeflew/id6836302736 (live 4 Dec 2026). Add the Google Play link when Android is public. Revisit privacy copy if features or hosting change. Keep `llms.txt`, `sitemap.xml` (lastmod) and the FAQPage JSON-LD in sync when pages or FAQ answers change.
