@@ -1,0 +1,16 @@
+# TimeFlew
+
+> TimeFlew is a free iPhone app with over 1,600 tiny jokes and five pointless toys, including bubble wrap. It has no ads, no account and no tracking, and it works offline.
+
+Swipe up for another short joke; swipe sideways and the sentence keeps going. Every so often a small toy turns up between the jokes: a light switch, a crooked picture, an empty drawer, a desk bell and six bubbles of bubble wrap (the last one popped refuses to stay popped). An on-device counter shows time spent in the feed. Made by independent developer Tridip Choudhury. Released on the App Store on 4 December 2026; rated 4+. Android is in closed testing.
+
+- App Store: https://apps.apple.com/app/timeflew/id6836302736
+
+## Pages
+
+- [Home](https://timeflewapp.github.io/): what TimeFlew is, screenshots and FAQ
+- [Bubble wrap](https://timeflewapp.github.io/bubble-wrap.html): the virtual bubble wrap toy
+- [Press kit](https://timeflewapp.github.io/press.html): fact sheet, descriptions, images and contact
+- [About](https://timeflewapp.github.io/about.html): what is in the app and who makes it
+- [Support](https://timeflewapp.github.io/support.html): help, resetting statistics, sounds
+- [Privacy](https://timeflewapp.github.io/privacy.html): no data collection; everything stays on the device
