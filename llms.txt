@@ -9,6 +9,7 @@ Swipe up for another short joke; swipe sideways and the sentence keeps going. Ev
 ## Pages
 
 - [Home](https://timeflewapp.github.io/): what TimeFlew is, screenshots and FAQ
+- [Jokes](https://timeflewapp.github.io/jokes.html): 16 sample jokes and how the joke feed works
 - [Bubble wrap](https://timeflewapp.github.io/bubble-wrap.html): the virtual bubble wrap toy
 - [Press kit](https://timeflewapp.github.io/press.html): fact sheet, descriptions, images and contact
 - [About](https://timeflewapp.github.io/about.html): what is in the app and who makes it
