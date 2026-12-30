@@ -44,10 +44,12 @@
 .screen .picture{position:relative;display:block;width:calc(330*var(--u));will-change:transform}
 .picture img{display:block;width:100%;height:auto;pointer-events:none}
 .picture .pear{position:absolute;inset:0;transition:transform .26s ease-in-out}
-.bubbles{display:grid;grid-template-columns:1fr 1fr;width:calc(248*var(--u))}
-.screen .bubbles button{position:relative;aspect-ratio:1;overflow:hidden}
-.bubbles i{position:absolute;inset:-23%;background:url(bubble-popped.webp) center/100% 100%}
-.bubbles .full{background-image:url(bubble-inflated.webp);transition:opacity .65s}
+.bubbles{position:relative;display:grid;grid-template-columns:1fr 1fr;width:calc(248*var(--u))}
+/* One sheet picture behind all six, reaching .2 of a bubble past the grid; the domes fade over it. */
+.bubbles::before{content:"";position:absolute;inset:-6.6667% -10%;background:url(bubble-sheet.webp) center/100% 100%;pointer-events:none}
+.screen .bubbles button{position:relative;aspect-ratio:1}
+.bubbles .full{position:absolute;inset:-10%;background:url(bubble-dome.webp) center/100% 100%;pointer-events:none;transition:opacity .65s}
+.screen .bubbles+.toy-caption{margin-top:calc(22*var(--u))}
 .bubbles .popped .full{opacity:0;transition-duration:.09s}
 .bubbles button:active:not(.popped) .full{transform:scale(.97)}
 .big{font-size:calc(38*var(--u));line-height:1.1;letter-spacing:-.04em;font-weight:600}
